@@ -1,0 +1,14 @@
+Vertex 1 1 0 0
+Vertex 2 -1 0 0
+Vertex 3 0 1 0
+Vertex 4 0 -1 0
+Vertex 5 0 0 1
+Vertex 6 0 0 -1
+Face 1 1 3 5
+Face 2 3 2 5
+Face 3 2 4 5
+Face 4 4 1 5
+Face 5 3 1 6
+Face 6 2 3 6
+Face 7 4 2 6
+Face 8 1 4 6

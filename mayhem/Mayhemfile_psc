@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: psc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/psc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/FuzzPsc @@
+    afl: true
+    timeout: 10

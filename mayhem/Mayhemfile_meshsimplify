@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: meshsimplify
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/meshsimplify/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/MeshSimplify @@ -numpts 100 -nfaces 4 -simplify
+    afl: true
+    timeout: 10

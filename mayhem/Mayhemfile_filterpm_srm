@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: filterpm_srm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/filterpm_srm/testsuite
+cmds:
+  - cmd: "/mayhem/mayhem/out/FilterPM @@ -srout 'F 0  1 0 0  0 1 0  0 0 1  -3 0 0  0.5' 0"
+    afl: true
+    timeout: 10

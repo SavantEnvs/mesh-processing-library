@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: filtermesh_ply
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/filtermesh_ply/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/Filtermesh @@ -triangulate -fixvertices -fixfaces -genus -stat
+    afl: true
+    timeout: 10

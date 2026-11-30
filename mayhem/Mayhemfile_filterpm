@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: filterpm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/filterpm/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/FilterPM @@ -nfaces 100 -outmesh
+    afl: true
+    timeout: 10
