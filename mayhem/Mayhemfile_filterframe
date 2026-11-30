@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: filterframe
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/filterframe/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/Filterframe @@ -stat
+    afl: true
+    timeout: 10

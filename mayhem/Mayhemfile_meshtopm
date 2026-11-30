@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: meshtopm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/meshtopm/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/MeshToPm @@ -nfaces 4 -simplify -nooutput
+    afl: true
+    timeout: 10

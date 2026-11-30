@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: filterimage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/filterimage/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/Filterimage @@ -stat
+    afl: true
+    timeout: 10

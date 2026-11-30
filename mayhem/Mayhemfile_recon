@@ -1,0 +1,9 @@
+project: savantenvs/mesh-processing-library
+target: recon
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/recon/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/Recon @@ -samplingd 0.05
+    afl: true
+    timeout: 10
